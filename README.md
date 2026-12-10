@@ -90,7 +90,7 @@ python3 run_qa.py "How many agents can a team submit per day?" --offline
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m pytest tests/ -q
-.venv/bin/python scripts/build_corpus_from_evidence.py  # 可选：从一手证据重建语料
+.venv/bin/python scripts/build_corpus_from_evidence.py  # 可选：需先用 RAGQA_EVID_DIR 指向外部一手取证目录（本仓不含，缺失时脚本会说明并退出）
 .venv/bin/python run_eval.py --offline      # 零网络自检
 cp .env.example .env                         # 填 OpenAI 兼容端点
 .venv/bin/python run_qa.py "How many turns does one game last?"  # 在线生成
