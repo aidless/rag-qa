@@ -1,7 +1,15 @@
 # Security Policy
 
-- Please report vulnerabilities privately (open a draft security advisory or
-  contact the maintainer); do not open a public issue with exploit details.
-- This is a research codebase maintained on a best-effort basis: there is no
-  SLA and no bug-bounty program.
-- Do not commit secrets (API keys, tokens, private keys). CI runs pytest and the offline eval; it does not run a secret scanner.
+## Supported Versions
+
+This is a personal research project; only the latest commit on the default branch is supported.
+
+## Reporting a Vulnerability
+
+If you discover a security issue, please **open a private GitHub security advisory** via this repository's **Security → Report a vulnerability** button (https://github.com/aidless/rag-qa/security/advisories/new), or contact the maintainer through their GitHub profile. Please do not open a public issue for exploit details.
+
+You can expect an initial response within 7 days.
+
+## Handling sensitive data
+
+Keep API keys, tokens and private keys out of commits, test fixtures, logs and public issue reports. Use synthetic examples or redact sensitive values before sharing a reproduction.
